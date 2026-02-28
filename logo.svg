@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8F0"/>
+      <stop offset="100%" style="stop-color:#FFE8D0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景圆形 -->
+  <circle cx="100" cy="100" r="95" fill="url(#bgGrad)" stroke="#FF9B50" stroke-width="3"/>
+  
+  <!-- 日记本 -->
+  <g transform="translate(120, 85)">
+    <!-- 封面 -->
+    <rect x="0" y="0" width="50" height="65" rx="3" fill="#FFB67E" stroke="#E8895A" stroke-width="2"/>
+    <!-- 装订线 -->
+    <line x1="8" y1="5" x2="8" y2="60" stroke="#E8895A" stroke-width="2"/>
+    <!-- 书页 -->
+    <rect x="12" y="8" width="32" height="8" rx="1" fill="#FFF8F0" opacity="0.8"/>
+    <rect x="12" y="20" width="28" height="6" rx="1" fill="#FFF8F0" opacity="0.6"/>
+    <rect x="12" y="30" width="25" height="6" rx="1" fill="#FFF8F0" opacity="0.6"/>
+    <rect x="12" y="40" width="30" height="6" rx="1" fill="#FFF8F0" opacity="0.6"/>
+    <rect x="12" y="50" width="20" height="6" rx="1" fill="#FFF8F0" opacity="0.6"/>
+  </g>
+  
+  <!-- 小狗身体 -->
+  <ellipse cx="75" cy="130" rx="45" ry="40" fill="#FFE0C8"/>
+  
+  <!-- 小狗头 -->
+  <circle cx="65" cy="80" r="35" fill="#FFE0C8"/>
+  
+  <!-- 小狗耳朵 -->
+  <ellipse cx="40" cy="55" rx="15" ry="22" fill="#FFB67E" transform="rotate(-15, 40, 55)"/>
+  <ellipse cx="90" cy="55" rx="15" ry="22" fill="#FFB67E" transform="rotate(15, 90, 55)"/>
+  
+  <!-- 小狗眼睛 -->
+  <circle cx="50" cy="75" r="8" fill="#3D3D3D"/>
+  <circle cx="80" cy="75" r="8" fill="#3D3D3D"/>
+  <!-- 眼睛高光 -->
+  <circle cx="53" cy="72" r="3" fill="white"/>
+  <circle cx="83" cy="72" r="3" fill="white"/>
+  
+  <!-- 小狗鼻子 -->
+  <ellipse cx="65" cy="92" rx="8" ry="6" fill="#4A3728"/>
+  
+  <!-- 小狗嘴巴 -->
+  <path d="M 57 100 Q 65 108 73 100" stroke="#4A3728" stroke-width="2" fill="none"/>
+  
+  <!-- 小狗舌头 -->
+  <ellipse cx="65" cy="105" rx="5" ry="8" fill="#FF8B8B"/>
+  
+  <!-- 小狗尾巴 -->
+  <path d="M 115 120 Q 140 100 135 130" stroke="#FFE0C8" stroke-width="12" fill="none" stroke-linecap="round"/>
+  
+  <!-- 小狗前腿 -->
+  <ellipse cx="45" cy="155" rx="12" ry="18" fill="#FFE0C8"/>
+  <ellipse cx="95" cy="155" rx="12" ry="18" fill="#FFE0C8"/>
+  
+  <!-- 小狗后腿 -->
+  <ellipse cx="55" cy="165" rx="15" ry="12" fill="#FFB67E"/>
+  <ellipse cx="105" cy="165" rx="15" ry="12" fill="#FFB67E"/>
+  
+  <!-- 脸颊腮红 -->
+  <ellipse cx="35" cy="88" rx="8" ry="5" fill="#FFB8B8" opacity="0.6"/>
+  <ellipse cx="95" cy="88" rx="8" ry="5" fill="#FFB8B8" opacity="0.6"/>
+  
+  <!-- 日记本上的小心心 -->
+  <path d="M 145 110 C 145 105 150 100 155 105 C 160 100 165 105 165 110 C 165 118 155 125 155 125 C 155 125 145 118 145 110" fill="#FF8B8B"/>
+</svg>
